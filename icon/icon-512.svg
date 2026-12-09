@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <!-- Background rounded square -->
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Decorative circles -->
+  <circle cx="100" cy="100" r="48" fill="#FFFFFF" opacity="0.15"/>
+  <circle cx="420" cy="400" r="64" fill="#FFFFFF" opacity="0.12"/>
+  <circle cx="400" cy="120" r="30" fill="#FFFFFF" opacity="0.1"/>
+  <!-- Main numbers -->
+  <text x="256" y="230" font-family="Arial, Helvetica, sans-serif" font-size="150" font-weight="800" fill="white" text-anchor="middle">123</text>
+  <!-- Small ordinal hint -->
+  <text x="256" y="320" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#C7D2FE" text-anchor="middle">1st 2nd 3rd</text>
+  <!-- Star -->
+  <path d="M256 360 L268 390 L300 390 L274 412 L284 444 L256 424 L228 444 L238 412 L212 390 L244 390 Z" fill="#FBBF24"/>
+</svg>
